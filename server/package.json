@@ -1,0 +1,7 @@
+{
+  "name": "mapat-server",
+  "version": "1.0.0",
+  "description": "MaPAT Node.js Media Server",
+  "main": "index.js",
+  "dependencies": {}
+}
